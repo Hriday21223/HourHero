@@ -1,2 +1,1 @@
-// React context providers for HourHero
-// Examples: AuthContext, HoursContext, ThemeContext
+export { AuthProvider, useAuth } from './AuthContext';
